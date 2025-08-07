@@ -20,7 +20,7 @@ http-server ./dash_output
 ```
 3. load http://<your_ip>:8080/manifest.mpd in roku or [dashif reference player](http://reference.dashif.org/dash.js/latest/samples/dash-if-reference-player/index.html)
 
-Need SSL
+Need SSL?
 1. generate ssl certs (you will need this if testing in bitmovin demo player)
 ```bash
 openssl req -newkey rsa:2048 -nodes -keyout key.pem -x509 -days 365 -out cert.pem
